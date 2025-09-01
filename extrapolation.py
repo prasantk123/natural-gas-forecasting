@@ -150,5 +150,5 @@ if __name__ == "__main__":
         price = predict_gas_price(date)
         print(f"Predicted price for {date}: ${price:.2f}")
     
-    print(f"\nModel trained on {len(prices)} data points from {dates[0].strftime('%Y-%m-%d')} to {dates[-1].strftime('%Y-%m-%d')}")
+    print(f"\nModel trained on {len(prices)} data points from {pd.to_datetime(dates[0]).strftime('%Y-%m-%d')} to {pd.to_datetime(dates[-1]).strftime('%Y-%m-%d')}")
     print(f"Forecast extends to: {continuous_dates[-1].strftime('%Y-%m-%d')}")
